@@ -17,6 +17,7 @@ I wanted the viewer to slow down and notice details they might miss if they just
   p5.js
 
   **Links:**
+  
   https://editor.p5js.org/mayawalcott/full/yJBjugUcN
   https://github.com/mayawalcott/interactive-experience/blob/main/index.html
   
